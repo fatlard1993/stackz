@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Generate Stackz's mod menu icon: a chest front, composed from the vanilla
-chest entity texture.
+"""Generate Stackz's mod menu icon: a hotbar slot holding diamonds with a stack
+count of 64k, drawn the way the game draws counts: Minecraft's own font, white,
+right-aligned in the slot's bottom corner over a dark shadow.
 
 Pure stdlib PNG reader and writer (zlib + struct) so it runs without Pillow,
 the same script generated art approach as the rest of the suite. Deterministic:
@@ -207,16 +208,76 @@ def blit(dst, src, dx, dy, sx=0, sy=0, w=None, h=None):
                 dst[dy + y][dx + x] = px
 
 
+def over(dst, src):
+    """Source-over blend of one RGBA pixel onto another."""
+    a = src[3] / 255.0
+    if a >= 1.0:
+        return src
+    if a <= 0.0:
+        return dst
+    out_a = a + dst[3] / 255.0 * (1 - a)
+    rgb = tuple(int(round((src[i] * a + dst[i] * dst[3] / 255.0 * (1 - a)) / out_a))
+                for i in range(3))
+    return rgb + (int(round(out_a * 255)),)
+
+
+def paint(dst, src, dx, dy, sx=0, sy=0, w=None, h=None, tint=None):
+    """Blend a region of src onto dst, clipped to it; tint replaces the colour,
+    keeping alpha."""
+    h = h if h is not None else len(src)
+    w = w if w is not None else len(src[0])
+    for y in range(h):
+        for x in range(w):
+            px = src[sy + y][sx + x]
+            if not px[3] or not (0 <= dy + y < len(dst) and 0 <= dx + x < len(dst[0])):
+                continue
+            if tint:
+                px = tint + (px[3],)
+            dst[dy + y][dx + x] = over(dst[dy + y][dx + x], px)
+
+
+def glyph_width(font, ch):
+    """Width of a glyph in the bitmap font: its rightmost lit column + 1, as
+    the game measures it. Each glyph advances by its width + 1."""
+    gx, gy = (ord(ch) % 16) * 8, (ord(ch) // 16) * 8
+    width = 0
+    for x in range(8):
+        if any(font[gy + y][gx + x][3] for y in range(8)):
+            width = x + 1
+    return width
+
+
+def draw_count(canvas, font, text, ix, iy):
+    """The item count as the game draws it over a slot's item at (ix, iy):
+    right-aligned so it ends at ix + 17, top at iy + 9, white over a shadow
+    one pixel down-right at a quarter of the colour (0x3F3F3F)."""
+    total = sum(glyph_width(font, ch) + 1 for ch in text)
+    for colour, off in (((63, 63, 63), 1), ((255, 255, 255), 0)):
+        x = ix + 17 - total
+        for ch in text:
+            gx, gy = (ord(ch) % 16) * 8, (ord(ch) // 16) * 8
+            paint(canvas, font, x + off, iy + 9 + off, sx=gx, sy=gy, w=8, h=8,
+                  tint=colour)
+            x += glyph_width(font, ch) + 1
+
+
 def build_icon():
-    """A chest front, cut from the chest entity texture: lid face, base face
-    and the latch straddling the seam. The mod is about how much fits in a
-    container, so a container is the icon."""
-    chest = vanilla("entity/chest/normal.png")
-    canvas = blank(16, 16)
-    blit(canvas, chest, 1, 1, sx=14, sy=14, w=14, h=5)     # lid front face
-    blit(canvas, chest, 1, 6, sx=14, sy=33, w=14, h=10)    # base front face
-    blit(canvas, chest, 7, 4, sx=1, sy=1, w=2, h=4)        # latch
-    return scale(canvas, 8)
+    """One hotbar slot, cut from the vanilla hotbar, with a diamond in it and a
+    count of 64k: a thousand stacks in a slot that used to hold one. The
+    slot's translucent well is laid over black so the white count stands out
+    on any background. Composed at 1x on a 20x20 canvas, then scaled x6."""
+    hotbar = vanilla("gui/sprites/hud/hotbar.png")
+    font = vanilla("font/ascii.png")
+    item = vanilla("item/diamond.png")
+    cell = [[(0, 0, 0, 255)] * 20 for _ in range(20)]
+    paint(cell, hotbar, 0, 0, sx=1, sy=1, w=20, h=20)   # first slot, outline trimmed
+    ix = iy = 2                                         # the slot's 16x16 well
+    paint(cell, item, ix, iy)
+    draw_count(cell, font, "64k", ix, iy)
+    big = scale(cell, 6)                                # 120x120
+    icon = blank(128, 128)
+    blit(icon, big, 4, 4)
+    return icon
 
 
 if __name__ == "__main__":
