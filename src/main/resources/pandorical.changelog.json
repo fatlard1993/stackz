@@ -4,6 +4,9 @@
 		"Hoppers, droppers, furnaces and everything else automation touches keep vanilla's 64, so sorters and comparator clocks work exactly as they did."
 	],
 	"versions": {
+		"1.0.9": [
+			"A mod menu icon: a hotbar slot holding diamonds with a stack count of 64k in the game's own count font."
+		],
 		"1.0.8": [
 			"Describes itself in one short line of what it adds."
 		],
