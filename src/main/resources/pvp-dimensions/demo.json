@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Stacker", "disguise": "minecraft:villager" },
     "name": "Stackz",
     "icon": "minecraft:cobblestone",
     "about": [
