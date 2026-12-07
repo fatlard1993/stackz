@@ -4,6 +4,9 @@
 		"Hoppers, droppers, furnaces and everything else automation touches keep vanilla's 64, so sorters and comparator clocks work exactly as they did."
 	],
 	"versions": {
+		"1.0.11": [
+			"The demo's guide is Stacker as a villager, where npcd is installed."
+		],
 		"1.0.10": [
 			"Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
 		],
