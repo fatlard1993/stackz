@@ -3,7 +3,7 @@
 	"id": "stackz",
 	"version": "${version}",
 	"name": "Stackz",
-	"description": "Bigger stacks for containers and items",
+	"description": "Chests, barrels, shulker boxes and your inventory stack into the millions, while hoppers keep 64",
 	"authors": [
 		"justfatlard"
 	],
