@@ -4,6 +4,9 @@
 		"Hoppers, droppers, furnaces and everything else automation touches keep vanilla's 64, so sorters and comparator clocks work exactly as they did."
 	],
 	"versions": {
+		"1.0.12": [
+			"The short description says which storage stacks into the millions and that automation keeps 64."
+		],
 		"1.0.11": [
 			"The demo's guide is Stacker as a villager, where npcd is installed."
 		],
