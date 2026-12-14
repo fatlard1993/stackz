@@ -4,6 +4,9 @@
 		"Hoppers, droppers, furnaces and everything else automation touches keep vanilla's 64, so sorters and comparator clocks work exactly as they did."
 	],
 	"versions": {
+		"1.0.15": [
+			"Shulker boxes stack into the millions again, and a box carried full of more than 99 of something is shown to players as one their game can read, with the real counts in its tooltip."
+		],
 		"1.0.14": [
 			"Shulker boxes hold 99 a slot, so a box carried full of something no longer crashes whoever clicks it, and boxes filled past that are split back down before anyone can."
 		],
