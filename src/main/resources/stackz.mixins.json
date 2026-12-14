@@ -13,11 +13,10 @@
     "CrafterBlockEntityMixin",
     "ItemStackCodecMixin",
     "ItemStackTemplateCodecMixin",
+    "ItemStackStreamCodecMixin",
     "BundleContentsMutableMixin",
     "BundleItemMixin",
     "MinecartHopperMixin",
-    "ShulkerBoxBlockEntityMixin",
-    "ShulkerBoxBlockMixin",
     "ComparatorSignalMixin",
     "SimpleMutableContainerAccessor",
     "ItemParticleStackMixin"
