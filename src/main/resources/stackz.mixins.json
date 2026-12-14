@@ -16,6 +16,8 @@
     "BundleContentsMutableMixin",
     "BundleItemMixin",
     "MinecartHopperMixin",
+    "ShulkerBoxBlockEntityMixin",
+    "ShulkerBoxBlockMixin",
     "ComparatorSignalMixin",
     "SimpleMutableContainerAccessor",
     "ItemParticleStackMixin"

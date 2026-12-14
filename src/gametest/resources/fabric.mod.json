@@ -9,6 +9,7 @@
 	"entrypoints": {
 		"fabric-client-gametest": [
 			"com.justfatlard.stackz.gametest.SmokeTest",
+			"com.justfatlard.stackz.gametest.ShulkerHashLimit",
 			"com.justfatlard.stackz.gametest.Showcase"
 		]
 	},

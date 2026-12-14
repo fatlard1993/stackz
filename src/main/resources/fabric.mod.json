@@ -3,7 +3,7 @@
 	"id": "stackz",
 	"version": "${version}",
 	"name": "Stackz",
-	"description": "Chests, barrels, shulker boxes and your inventory stack into the millions, while hoppers keep 64",
+	"description": "Chests, barrels and your inventory stack into the millions, shulker boxes to 99, while hoppers keep 64",
 	"authors": [
 		"justfatlard"
 	],

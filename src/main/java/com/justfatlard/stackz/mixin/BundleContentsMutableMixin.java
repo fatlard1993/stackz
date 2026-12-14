@@ -35,7 +35,7 @@ public abstract class BundleContentsMutableMixin {
 	 * <p>Nine types of ninety-nine is still far more than the weight model this replaced ever
 	 * allowed, so the mod keeps its point - a bundle is for variety, and the stack is for count.
 	 */
-	private static final int MAX_PER_TYPE = 99;
+	private static final int MAX_PER_TYPE = com.justfatlard.stackz.ClickRepair.MAX_PER_ENTRY;
 
 	/**
 	 * The item list lives on the superclass, {@code SimpleMutableContainer}, so a
