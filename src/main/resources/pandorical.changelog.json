@@ -4,6 +4,9 @@
 		"Hoppers, droppers, furnaces and everything else automation touches keep vanilla's 64, so sorters and comparator clocks work exactly as they did."
 	],
 	"versions": {
+		"1.0.14": [
+			"Shulker boxes hold 99 a slot, so a box carried full of something no longer crashes whoever clicks it, and boxes filled past that are split back down before anyone can."
+		],
 		"1.0.13": [
 			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
 		],
