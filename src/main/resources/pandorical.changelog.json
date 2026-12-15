@@ -17,9 +17,6 @@
 		"1.0.11": [
 			"The demo's guide is Stacker as a villager, where npcd is installed."
 		],
-		"1.0.7": [
-			"Asking an item or a container how much it stacks to no longer builds a callback object each time, which hoppers do constantly."
-		],
 		"1.0.3": [
 			"A hopper fills a furnace, dropper or crafter only as far as that container holds.",
 			"It read the item's own stack size instead of the container's, so a capped slot crept past 64 a piece at a time."
