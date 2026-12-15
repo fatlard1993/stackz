@@ -3,6 +3,7 @@
 		"Storage holds as much as you can throw at it: chests, barrels, ender chests, shulker boxes and your own inventory stack a single item into the millions.",
 		"Hoppers, droppers, furnaces and everything else automation touches keep vanilla's 64, so sorters and comparator clocks work exactly as they did."
 	],
+	"group": "Storage and crafting",
 	"versions": {
 		"1.0.15": [
 			"Shulker boxes stack into the millions again, and a box carried full of more than 99 of something is shown to players as one their game can read, with the real counts in its tooltip."
