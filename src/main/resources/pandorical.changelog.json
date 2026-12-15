@@ -12,7 +12,7 @@
 			"Shulker boxes hold 99 a slot, so a box carried full of something no longer crashes whoever clicks it, and boxes filled past that are split back down before anyone can."
 		],
 		"1.0.13": [
-			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+			"Runs on Minecraft 26.4."
 		],
 		"1.0.12": [
 			"The short description says which storage stacks into the millions and that automation keeps 64."
@@ -20,20 +20,11 @@
 		"1.0.11": [
 			"The demo's guide is Stacker as a villager, where npcd is installed."
 		],
-		"1.0.10": [
-			"Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
-		],
 		"1.0.9": [
 			"A mod menu icon: a hotbar slot holding diamonds with a stack count of 64k in the game's own count font."
 		],
-		"1.0.8": [
-			"Describes itself in one short line of what it adds."
-		],
 		"1.0.7": [
 			"Asking an item or a container how much it stacks to no longer builds a callback object each time, which hoppers do constantly."
-		],
-		"1.0.6": [
-			"Drop changelog notes for changes nothing in the game shows."
 		],
 		"1.0.3": [
 			"A hopper fills a furnace, dropper or crafter only as far as that container holds.",
