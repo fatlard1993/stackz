@@ -14,14 +14,8 @@
 		"1.0.13": [
 			"Runs on Minecraft 26.4."
 		],
-		"1.0.12": [
-			"The short description says which storage stacks into the millions and that automation keeps 64."
-		],
 		"1.0.11": [
 			"The demo's guide is Stacker as a villager, where npcd is installed."
-		],
-		"1.0.9": [
-			"A mod menu icon: a hotbar slot holding diamonds with a stack count of 64k in the game's own count font."
 		],
 		"1.0.7": [
 			"Asking an item or a container how much it stacks to no longer builds a callback object each time, which hoppers do constantly."
