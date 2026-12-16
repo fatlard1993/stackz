@@ -11,9 +11,6 @@
 		"1.0.14": [
 			"Shulker boxes hold 99 a slot, so a box carried full of something no longer crashes whoever clicks it, and boxes filled past that are split back down before anyone can."
 		],
-		"1.0.13": [
-			"Runs on Minecraft 26.4."
-		],
 		"1.0.11": [
 			"Stacker, a villager, meets you in its demo."
 		],
