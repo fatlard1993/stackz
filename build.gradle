@@ -35,6 +35,22 @@ dependencies {
 
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+	// The pictures show what a player with Pandorical sees: big counts drawn short. Only for a
+	// -Ppictures run, so the smoke test still runs this mod alone, as it ships. Named by the
+	// version Pandorical declares, since build/libs keeps every old jar.
+	if (project.hasProperty("pictures")) {
+		def pandoricalVersion = new Properties().with {
+			file("../pandorical/gradle.properties").withInputStream { load(it) }
+			getProperty("mod_version")?.trim()
+		}
+		def pandoricalJar = file("../pandorical/build/libs/pandorical-${pandoricalVersion}.jar")
+		if (!pandoricalJar.exists()) {
+			throw new GradleException("The pictures load Pandorical, and ${pandoricalJar.name} is not built:" +
+				" run `mc-build pandorical` (or ./gradlew build in ../pandorical) first.")
+		}
+		gametestRuntimeOnly files(pandoricalJar)
+	}
 }
 
 // Fabric tests these predicates against the loader's *normalized* game version,
