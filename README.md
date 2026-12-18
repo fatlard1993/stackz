@@ -4,6 +4,8 @@
 
 Storage holds as much as you can throw at it: a chest slot takes millions of one thing. Hoppers, droppers and furnaces still hold 64, so every sorter and comparator clock works as it did.
 
+![A chest whose slots hold 21 million cobblestone, 3.4 million deepslate, 1.2 million redstone and hundreds of thousands of iron, dirt and sand, each count drawn short, above an inventory of ordinary stacks of 64 and less](screenshots/million-stack-chest.jpg)
+
 ## Features
 
 - **Unlimited storage stacking**: player inventory, chests, barrels, ender chests, shulker boxes, and minecart chests hold up to roughly 21.4 million of a single non-durability item per slot
