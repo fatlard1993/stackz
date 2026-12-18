@@ -1,6 +1,6 @@
 # Stackz
 
-<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/stackz"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/stackz"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Get it on ender index"></a>
 
 Storage holds as much as you can throw at it: a chest slot takes millions of one thing. Hoppers, droppers and furnaces still hold 64, so every sorter and comparator clock works as it did.
 
