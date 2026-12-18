@@ -20,7 +20,7 @@ Storage holds as much as you can throw at it: a chest slot takes millions of one
 
 ### Installing
 
-Server-side only: players connect with an unmodified client. Pandorical is optional; on a client running it, big counts are drawn short.
+Server-side only, with [Fabric API](https://modrinth.com/mod/fabric-api): players connect with an unmodified client. Pandorical is optional; on a client running it, big counts are drawn short.
 
 ### Development
 
